@@ -1,0 +1,82 @@
+<p align="center">
+  <a href="https://bobby001za.github.io"><img src="assets/banner.png" alt="Bobby Yang: motion graphics, 3D and design, Durban, South Africa" width="100%"></a>
+</p>
+
+## Hi, I'm Bobby
+
+I'm a motion graphic artist, 3D artist and graphic designer based in **Durban, South Africa**. I started in 2D design and I'm now going deeper into 3D characters and animation. I like work that explains something clearly and still has personality.
+
+I also run **YStudios**, a short-form tech channel with tech reviews, tips and comedy, fronted by two characters, Yin and Yang, that I'm designing and animating myself.
+
+**Portfolio:** [bobby001za.github.io](https://bobby001za.github.io)
+
+---
+
+### Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io"><img src="assets/showreel.jpg" alt="Profile intro 2026"></a>
+<b>Profile intro 2026</b><br>
+A 60-second kinetic intro: search, name reveal, a Durban location shot, and an animated skills breakdown.
+</td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/buldak.jpg" alt="How to make Buldak noodles"></a>
+<b>How to make Buldak noodles</b><br>
+A 42-second illustrated how-to in eight shots, cut to an original cooking-show track.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/retro.jpg" alt="Profile intro, retro cut"></a>
+<b>Profile intro, retro cut</b><br>
+The same story as an 80s synthwave piece, with a pixel search window and a neon Durban skyline.
+</td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/ytbar.jpg" alt="YouTube action bar overlay"></a>
+<b>YouTube action bar overlay</b><br>
+A like and subscribe bar for the bottom of a video, with a transparent version for editing.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/likesub.jpg" alt="Like and subscribe, dark 3D card"></a>
+<b>Like and subscribe, dark 3D card</b><br>
+A dark-mode call to action on a tilted 3D card.
+</td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/buttons.jpg" alt="Button types in 3D"></a>
+<b>Button types in 3D</b><br>
+A motion study of seven web button types with real extruded depth.
+</td>
+</tr>
+</table>
+
+### In progress (Blender)
+
+- **Yin and Yang**: the two hosts of YStudios, rigged for animation
+- **Low-poly anime girl**: an early-2000s console-style character, textured and rigged
+- **Neon gas station**: a rainy cyberpunk scene with billboard-covered towers
+
+---
+
+### Skills
+
+Rated honestly out of 5.
+
+| Motion and 3D | | Design | | AI and automation | |
+|---|---|---|---|---|---|
+| After Effects | ★★★★☆ 4 | Photoshop | ★★★★½ 4.5 | Claude AI | ★★★★☆ 4 |
+| CapCut | ★★★½☆ 3.5 | Illustrator | ★★★★☆ 4 | ElevenLabs | ★★★☆☆ 3 |
+| Mixamo | ★★★☆☆ 3 | Figma | ★★★½☆ 3.5 | Meshy | ★★★☆☆ 3 |
+| Blender | ★★½☆☆ 2.5 | InDesign | ★★★½☆ 3.5 | Zapier | ★★★☆☆ 3 |
+
+### Off the clock
+
+Drawing, cooking and gaming. I play Apex Legends as **daydreamz**.
+
+---
+
+<p align="center">Open to studio roles, freelance motion work and collaborations.<br>
+<a href="https://bobby001za.github.io">See the full portfolio</a></p>
