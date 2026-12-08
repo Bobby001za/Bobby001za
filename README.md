@@ -86,7 +86,7 @@ Rated honestly out of 5.
 | Motion and 3D | | Design | | AI and automation | |
 |---|---|---|---|---|---|
 | After Effects | ★★★★☆ 4 | Photoshop | ★★★★½ 4.5 | Claude AI | ★★★★☆ 4 |
-| CapCut | ★★★½☆ 3.5 | Illustrator | ★★★★☆ 4 | ElevenLabs | ★★★☆☆ 3 |
+| CapCut | ★★★★☆ 4 | Illustrator | ★★★★☆ 4 | ElevenLabs | ★★★☆☆ 3 |
 | Mixamo | ★★★☆☆ 3 | Figma | ★★★½☆ 3.5 | Meshy | ★★★☆☆ 3 |
 | Blender | ★★½☆☆ 2.5 | InDesign | ★★★½☆ 3.5 | Zapier | ★★★☆☆ 3 |
 
