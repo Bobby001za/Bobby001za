@@ -15,7 +15,7 @@ Today I put that knowledge to work with AI. It handles the repetitive build work
 
 Every day I push the workflow a little further, using AI to produce more designs, test more ideas and spend my time on the decisions that matter. That's how I believe it was meant to be used: as a tool in a designer's hands.
 
-**Portfolio:** [bobby001za.github.io](https://bobby001za.github.io) · **Email:** [yangbobby47@gmail.com](mailto:yangbobby47@gmail.com)
+**Portfolio:** [bobby001za.github.io](https://bobby001za.github.io) · **Email:** [yangbobby47@gmail.com](mailto:yangbobby47@gmail.com) · **TikTok:** [@daydreamz_za](https://www.tiktok.com/@daydreamz_za) (17K followers)
 
 ---
 
@@ -97,5 +97,5 @@ Drawing, cooking and gaming. I play Apex Legends as **daydreamz**.
 ---
 
 <p align="center">Open to studio roles, freelance motion work and collaborations.<br>
-<a href="mailto:yangbobby47@gmail.com">yangbobby47@gmail.com</a> · 
+<a href="mailto:yangbobby47@gmail.com">yangbobby47@gmail.com</a> · <a href="https://www.tiktok.com/@daydreamz_za">TikTok</a> · 
 <a href="https://bobby001za.github.io">See the full portfolio</a></p>
