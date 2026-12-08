@@ -17,39 +17,59 @@ I also run **YStudios**, a short-form tech channel with tech reviews, tips and c
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bobby001za.github.io"><img src="assets/showreel.jpg" alt="Profile intro 2026"></a>
-<b>Profile intro 2026</b><br>
-A 60-second kinetic intro: search, name reveal, a Durban location shot, and an animated skills breakdown.
+<a href="https://bobby001za.github.io/#work"><img src="assets/circuit.jpg" alt="Circuit eyes"></a><br>
+<b>Circuit eyes</b><br>
+Glowing purple anime eyes that burst into a living circuit board. A neon tech intro.
 </td>
 <td width="50%" valign="top">
-<a href="https://bobby001za.github.io/#work"><img src="assets/buldak.jpg" alt="How to make Buldak noodles"></a>
+<a href="https://bobby001za.github.io/#stills"><img src="assets/wallpaper.jpg" alt="Purple circuit wallpaper" width="45%"></a><br>
+<b>Purple circuit wallpaper</b><br>
+A matching phone wallpaper of glowing traces and chips.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/"><img src="assets/showreel.jpg" alt="Profile intro 2026"></a><br>
+<b>Profile intro 2026</b><br>
+A 60-second kinetic intro: search, name reveal, a Durban location shot and an animated skills breakdown.
+</td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/rtx.jpg" alt="RTX 3090 feature callouts" width="70%"></a><br>
+<b>RTX 3090 feature callouts</b><br>
+Tracked callouts, titles and specs over a product animation (render by REDXSTUDIO).
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/buldak.jpg" alt="How to make Buldak noodles"></a><br>
 <b>How to make Buldak noodles</b><br>
 A 42-second illustrated how-to in eight shots, cut to an original cooking-show track.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="https://bobby001za.github.io/#work"><img src="assets/retro.jpg" alt="Profile intro, retro cut"></a>
+<a href="https://bobby001za.github.io/#work"><img src="assets/retro.jpg" alt="Profile intro, retro cut"></a><br>
 <b>Profile intro, retro cut</b><br>
 The same story as an 80s synthwave piece, with a pixel search window and a neon Durban skyline.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://bobby001za.github.io/#work"><img src="assets/ytbar.jpg" alt="YouTube action bar overlay"></a>
+<a href="https://bobby001za.github.io/#work"><img src="assets/ytbar.jpg" alt="YouTube action bar overlay"></a><br>
 <b>YouTube action bar overlay</b><br>
 A like and subscribe bar for the bottom of a video, with a transparent version for editing.
+</td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/likesub.jpg" alt="Like and subscribe, dark 3D card"></a><br>
+<b>Like and subscribe, dark 3D card</b><br>
+A dark-mode call to action on a tilted 3D card.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bobby001za.github.io/#work"><img src="assets/likesub.jpg" alt="Like and subscribe, dark 3D card"></a>
-<b>Like and subscribe, dark 3D card</b><br>
-A dark-mode call to action on a tilted 3D card.
-</td>
-<td width="50%" valign="top">
-<a href="https://bobby001za.github.io/#work"><img src="assets/buttons.jpg" alt="Button types in 3D"></a>
+<a href="https://bobby001za.github.io/#work"><img src="assets/buttons.jpg" alt="Button types in 3D"></a><br>
 <b>Button types in 3D</b><br>
 A motion study of seven web button types with real extruded depth.
 </td>
+<td></td>
 </tr>
 </table>
 
