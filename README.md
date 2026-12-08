@@ -9,11 +9,15 @@
 
 ## Hi, I'm Bobby
 
-I'm a motion graphic artist, 3D artist and graphic designer based in **Durban, South Africa**. I started in 2D design and I'm now going deeper into 3D characters and animation. I like work that explains something clearly and still has personality.
+I'm a motion graphic artist, 3D artist and graphic designer from **Durban, South Africa**. Years of design work taught me what makes a frame land: clear hierarchy, honest type, colour with a purpose and timing that feels right.
+
+Today I put that knowledge to work with AI. It handles the repetitive build work and the first passes, while I make the calls on story, layout, motion and polish. That split lets me ship cleaner work, faster, without giving up the craft.
+
+Every day I push the workflow a little further, using AI to produce more designs, test more ideas and spend my time on the decisions that matter. That's how I believe it was meant to be used: as a tool in a designer's hands.
 
 I also run **YStudios**, a short-form tech channel with tech reviews, tips and comedy, fronted by two characters, Yin and Yang, that I'm designing and animating myself.
 
-**Portfolio:** [bobby001za.github.io](https://bobby001za.github.io)
+**Portfolio:** [bobby001za.github.io](https://bobby001za.github.io) · **Email:** [yangbobby47@gmail.com](mailto:yangbobby47@gmail.com)
 
 ---
 
@@ -104,4 +108,5 @@ Drawing, cooking and gaming. I play Apex Legends as **daydreamz**.
 ---
 
 <p align="center">Open to studio roles, freelance motion work and collaborations.<br>
+<a href="mailto:yangbobby47@gmail.com">yangbobby47@gmail.com</a> · 
 <a href="https://bobby001za.github.io">See the full portfolio</a></p>
