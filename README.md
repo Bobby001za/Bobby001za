@@ -2,6 +2,11 @@
   <a href="https://bobby001za.github.io"><img src="assets/banner.png" alt="Bobby Yang: motion graphics, 3D and design, Durban, South Africa" width="100%"></a>
 </p>
 
+<p align="center">
+  <a href="https://bobby001za.github.io"><img src="assets/intro.gif" alt="Bobby Yang profile intro 2026, preview. Click to watch the full intro with sound." width="100%"></a><br>
+  <sub><b>Profile intro 2026</b> · <a href="https://bobby001za.github.io">Watch the full 60-second intro with sound</a></sub>
+</p>
+
 ## Hi, I'm Bobby
 
 I'm a motion graphic artist, 3D artist and graphic designer based in **Durban, South Africa**. I started in 2D design and I'm now going deeper into 3D characters and animation. I like work that explains something clearly and still has personality.
@@ -29,47 +34,39 @@ A matching phone wallpaper of glowing traces and chips.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bobby001za.github.io/"><img src="assets/showreel.jpg" alt="Profile intro 2026"></a><br>
-<b>Profile intro 2026</b><br>
-A 60-second kinetic intro: search, name reveal, a Durban location shot and an animated skills breakdown.
-</td>
-<td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/rtx.jpg" alt="RTX 3090 feature callouts" width="70%"></a><br>
 <b>RTX 3090 feature callouts</b><br>
 Tracked callouts, titles and specs over a product animation (render by REDXSTUDIO).
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/buldak.jpg" alt="How to make Buldak noodles"></a><br>
 <b>How to make Buldak noodles</b><br>
 A 42-second illustrated how-to in eight shots, cut to an original cooking-show track.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/retro.jpg" alt="Profile intro, retro cut"></a><br>
 <b>Profile intro, retro cut</b><br>
 The same story as an 80s synthwave piece, with a pixel search window and a neon Durban skyline.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/ytbar.jpg" alt="YouTube action bar overlay"></a><br>
 <b>YouTube action bar overlay</b><br>
 A like and subscribe bar for the bottom of a video, with a transparent version for editing.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/likesub.jpg" alt="Like and subscribe, dark 3D card"></a><br>
 <b>Like and subscribe, dark 3D card</b><br>
 A dark-mode call to action on a tilted 3D card.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/buttons.jpg" alt="Button types in 3D"></a><br>
 <b>Button types in 3D</b><br>
 A motion study of seven web button types with real extruded depth.
 </td>
-<td></td>
 </tr>
 </table>
 
