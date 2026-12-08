@@ -15,8 +15,6 @@ Today I put that knowledge to work with AI. It handles the repetitive build work
 
 Every day I push the workflow a little further, using AI to produce more designs, test more ideas and spend my time on the decisions that matter. That's how I believe it was meant to be used: as a tool in a designer's hands.
 
-I also run **YStudios**, a short-form tech channel with tech reviews, tips and comedy, fronted by two characters, Yin and Yang, that I'm designing and animating myself.
-
 **Portfolio:** [bobby001za.github.io](https://bobby001za.github.io) · **Email:** [yangbobby47@gmail.com](mailto:yangbobby47@gmail.com)
 
 ---
@@ -84,7 +82,6 @@ A motion study of seven web button types with real extruded depth.
 
 ### In progress (Blender)
 
-- **Yin and Yang**: the two hosts of YStudios, rigged for animation
 - **Low-poly anime girl**: an early-2000s console-style character, textured and rigged
 - **Neon gas station**: a rainy cyberpunk scene with billboard-covered towers
 
