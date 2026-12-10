@@ -36,6 +36,18 @@ A 3-minute 3D motion tutorial: designing RigLab, a glass-style PC builder concep
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/kennag.jpg" alt="Kenna G. Gloss logo reveal"></a><br>
+<b>Kenna G. Gloss logo reveal</b><br>
+Client work in After Effects for a lip gloss brand: smoke rises over a liquid purple background and reveals the wordmark and "Taste the Kenergy".
+</td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/krispy.jpg" alt="Krispy Kickz logo animation"></a><br>
+<b>Krispy Kickz logo animation</b><br>
+Client work in After Effects for a sneaker cleaning, refresh and repair business: slashes snap in and the KRISPY//KICKZ wordmark slides out.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/circuit.jpg" alt="Circuit eyes"></a><br>
 <b>Circuit eyes</b><br>
 Glowing purple anime eyes that burst into a living circuit board. A neon tech intro.
