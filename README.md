@@ -84,11 +84,6 @@ A motion study of seven web button types with real extruded depth.
 </tr>
 </table>
 
-### In progress (Blender)
-
-- **Low-poly anime girl**: an early-2000s console-style character, textured and rigged
-- **Neon gas station**: a rainy cyberpunk scene with billboard-covered towers
-
 ---
 
 ### Skills
