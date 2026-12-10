@@ -29,46 +29,54 @@ Every day I push the workflow a little further, using AI to produce more designs
 Glowing purple anime eyes that burst into a living circuit board. A neon tech intro.
 </td>
 <td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/prompting.jpg" alt="Prompt engineering with Claude"></a><br>
+<b>Prompt engineering with Claude</b><br>
+A motion explainer on briefing AI well: success criteria, clear briefs, examples, tags, roles, reasoning and chaining. It's how I work: precise prompts, faster and cleaner results.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/studios.jpg" alt="What studios look for in motion designers"></a><br>
 <b>What studios look for in motion designers</b><br>
 A 78-second editorial explainer: six points, each with its own animated diagram.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/rtx.jpg" alt="RTX 3090 feature callouts" width="70%"></a><br>
 <b>RTX 3090 feature callouts</b><br>
 Tracked callouts, titles and specs over a product animation (render by REDXSTUDIO).
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/buldak.jpg" alt="How to make Buldak noodles"></a><br>
 <b>How to make Buldak noodles</b><br>
 A 42-second illustrated how-to in eight shots, cut to an original cooking-show track.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/retro.jpg" alt="Profile intro, retro cut"></a><br>
 <b>Profile intro, retro cut</b><br>
 The same story as an 80s synthwave piece, with a pixel search window and a neon Durban skyline.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/ytbar.jpg" alt="YouTube action bar overlay"></a><br>
 <b>YouTube action bar overlay</b><br>
 A like and subscribe bar for the bottom of a video, with a transparent version for editing.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/likesub.jpg" alt="Like and subscribe, dark 3D card"></a><br>
 <b>Like and subscribe, dark 3D card</b><br>
 A dark-mode call to action on a tilted 3D card.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/buttons.jpg" alt="Button types in 3D"></a><br>
 <b>Button types in 3D</b><br>
 A motion study of seven web button types with real extruded depth.
 </td>
+<td></td>
 </tr>
 </table>
 
