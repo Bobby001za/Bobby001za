@@ -24,65 +24,70 @@ Every day I push the workflow a little further, using AI to produce more designs
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/print.jpg" alt="Design for print in Photoshop"></a><br>
+<b>Design for print in Photoshop</b><br>
+A 2:30 3D motion tutorial: packaging that folds itself, print-ready files, AI automation for the busywork, apparel mockups and a controller logo built with the pen tool. Original score.
+</td>
+<td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/figma.jpg" alt="Design an app in Figma"></a><br>
 <b>Design an app in Figma</b><br>
 A 3-minute 3D motion tutorial: designing RigLab, a glass-style PC builder concept, from frames and components to a Smart Animate prototype and Dev Mode handoff. Original score.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/circuit.jpg" alt="Circuit eyes"></a><br>
 <b>Circuit eyes</b><br>
 Glowing purple anime eyes that burst into a living circuit board. A neon tech intro.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/breakdown.jpg" alt="How this edit was made: a CapCut breakdown"></a><br>
 <b>How this edit was made: a CapCut breakdown</b><br>
 A 3D motion breakdown of my own CapCut anime edit, step by step with real frames and beat data, then the full edit. (Footage and music belong to their owners.)
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/capcut.jpg" alt="Edit like a pro in CapCut"></a><br>
 <b>Edit like a pro in CapCut</b><br>
 A 3D motion explainer touring nine CapCut tools, each with a floating 3D icon and a live demo in an animated editor.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/prompting.jpg" alt="Prompt engineering with Claude"></a><br>
 <b>Prompt engineering with Claude</b><br>
 A motion explainer on briefing AI well: success criteria, clear briefs, examples, tags, roles, reasoning and chaining. It's how I work: precise prompts, faster and cleaner results.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/studios.jpg" alt="What studios look for in motion designers"></a><br>
 <b>What studios look for in motion designers</b><br>
 A 78-second editorial explainer: six points, each with its own animated diagram.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/rtx.jpg" alt="RTX 3090 feature callouts" width="70%"></a><br>
 <b>RTX 3090 feature callouts</b><br>
 Tracked callouts, titles and specs over a product animation (render by REDXSTUDIO).
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/retro.jpg" alt="Profile intro, retro cut"></a><br>
 <b>Profile intro, retro cut</b><br>
 The same story as an 80s synthwave piece, with a pixel search window and a neon Durban skyline.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/ytbar.jpg" alt="YouTube action bar overlay"></a><br>
 <b>YouTube action bar overlay</b><br>
 A like and subscribe bar for the bottom of a video, with a transparent version for editing.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/likesub.jpg" alt="Like and subscribe, dark 3D card"></a><br>
 <b>Like and subscribe, dark 3D card</b><br>
 A dark-mode call to action on a tilted 3D card.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/buttons.jpg" alt="Button types in 3D"></a><br>
 <b>Button types in 3D</b><br>
