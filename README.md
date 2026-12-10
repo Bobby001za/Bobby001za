@@ -29,28 +29,28 @@ Every day I push the workflow a little further, using AI to produce more designs
 Glowing purple anime eyes that burst into a living circuit board. A neon tech intro.
 </td>
 <td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/capcut.jpg" alt="Edit like a pro in CapCut"></a><br>
+<b>Edit like a pro in CapCut</b><br>
+A 3D motion explainer touring nine CapCut tools, each with a floating 3D icon and a live demo in an animated editor.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/prompting.jpg" alt="Prompt engineering with Claude"></a><br>
 <b>Prompt engineering with Claude</b><br>
 A motion explainer on briefing AI well: success criteria, clear briefs, examples, tags, roles, reasoning and chaining. It's how I work: precise prompts, faster and cleaner results.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/studios.jpg" alt="What studios look for in motion designers"></a><br>
 <b>What studios look for in motion designers</b><br>
 A 78-second editorial explainer: six points, each with its own animated diagram.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/rtx.jpg" alt="RTX 3090 feature callouts" width="70%"></a><br>
 <b>RTX 3090 feature callouts</b><br>
 Tracked callouts, titles and specs over a product animation (render by REDXSTUDIO).
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://bobby001za.github.io/#work"><img src="assets/buldak.jpg" alt="How to make Buldak noodles"></a><br>
-<b>How to make Buldak noodles</b><br>
-A 42-second illustrated how-to in eight shots, cut to an original cooking-show track.
 </td>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/retro.jpg" alt="Profile intro, retro cut"></a><br>
