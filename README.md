@@ -113,10 +113,18 @@ A like and subscribe bar for the bottom of a video, with a transparent version f
 A dark-mode call to action on a tilted 3D card.
 </td>
 <td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/magnetic.jpg" alt="Magnetic buttons"></a><br>
+<b>Magnetic buttons</b><br>
+A 10-second UI motion study: buttons that reach for the cursor and spring back, for websites and apps.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#work"><img src="assets/buttons.jpg" alt="Button types in 3D"></a><br>
 <b>Button types in 3D</b><br>
 A motion study of seven web button types with real extruded depth.
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
