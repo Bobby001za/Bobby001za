@@ -124,7 +124,11 @@ A 10-second UI motion study: buttons that reach for the cursor and spring back, 
 <b>Button types in 3D</b><br>
 A motion study of seven web button types with real extruded depth.
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#work"><img src="assets/aivseditor.jpg" alt="AI vs Editor, a comedy skit"></a><br>
+<b>AI vs Editor, a comedy skit</b><br>
+A 22-second animated skit: a boss asks why she can't just use AI, and the editor offers a deal. Rigged pixel-art characters, lip sync and a 3D office built in Blender.
+</td>
 </tr>
 </table>
 
