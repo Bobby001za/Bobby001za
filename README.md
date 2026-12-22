@@ -21,6 +21,13 @@ Every day I push the workflow a little further, using AI to produce more designs
 
 ### Featured work
 
+<p align="center">
+  <a href="https://bobby001za.github.io/#lab"><img src="assets/laptop.gif" alt="Interactive 3D gaming laptop with cyan and purple lighting, turning on an office desk. Click to try it in your browser." width="100%"></a><br>
+  <b>Interactive 3D laptop</b><br>
+  A gaming laptop built in Blender and running live in the browser. Spin it, open the lid and press all 100 keys: what you type shows up on its screen.<br>
+  <a href="https://bobby001za.github.io/#lab"><b>Take it for a spin</b></a>
+</p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
