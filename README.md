@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://bobby001za.github.io"><img src="assets/banner.png" alt="Bobby Yang: motion graphics, 3D and graphic design from Durban. Click to visit the portfolio at bobby001za.github.io" width="100%"></a>
+  <a href="https://bobby001za.github.io/EZPZresume/"><img src="assets/ezpzresume.png" alt="EZPZresume: make a job-ready CV for free. Click to open the site and make your CV." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://bobby001za.github.io/EZPZresume/"><img src="assets/ezpzresume.png" alt="EZPZresume: make a job-ready CV for free. Click to open the site and make your CV." width="100%"></a>
+  <a href="https://bobby001za.github.io"><img src="assets/banner.png" alt="Bobby Yang: motion graphics, 3D and graphic design from Durban. Click to visit the portfolio at bobby001za.github.io" width="100%"></a>
 </p>
 
 <p align="center">
