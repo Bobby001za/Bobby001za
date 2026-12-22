@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://bobby001za.github.io/EZPZresume/"><img src="assets/ezpzresume.png" alt="EZPZresume: make a job-ready CV for free. Click to open the site and make your CV." width="100%"></a>
+</p>
+
+<p align="center">
   <a href="https://bobby001za.github.io"><img src="assets/intro.gif" alt="Bobby Yang profile intro 2026, preview. Click to watch the full intro with sound." width="100%"></a><br>
   <sub><b>Profile intro 2026</b> · <a href="https://bobby001za.github.io">Watch the full 60-second intro with sound</a></sub>
 </p>
