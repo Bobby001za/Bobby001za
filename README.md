@@ -23,26 +23,33 @@ Every day I push the workflow a little further, using AI to produce more designs
 
 Built in Blender, running live in your browser. Tap any of them to try it.
 
-<p align="center">
-  <a href="https://bobby001za.github.io/#controller"><img src="assets/controller.gif" alt="Interactive 3D game controller floating in front of a monitor. Its buttons press, sticks move and rings turn, then it comes apart into its inside parts. Click to try it." width="100%"></a><br>
-  <b>Game controller</b><br>
-  Press every button, move the sticks, turn the tension rings, then take it apart. Plug in a real controller and this one copies it.<br>
-  <a href="https://bobby001za.github.io/#controller"><b>Pick it up</b></a>
-</p>
-
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bobby001za.github.io/#laptop"><img src="assets/laptop.gif" alt="Interactive 3D gaming laptop with cyan and purple lighting, turning on an office desk. Click to try it." width="100%"></a><br>
-<b>Gaming laptop</b><br>
-Spin it, open the lid and press all 100 keys. What you type shows up on its screen.<br>
-<a href="https://bobby001za.github.io/#laptop"><b>Take it for a spin</b></a>
+<a href="https://bobby001za.github.io/#pc"><img src="assets/white-pc.gif" alt="Interactive 3D white desktop PC with glowing fans. It lifts off an office desk and comes apart into glass panels, fans, motherboard, cooler and graphics card. Click to try it." width="100%"></a><br>
+<b>White PC</b><br>
+Slide a bar and it floats off the desk and comes apart into 40 parts you can step through. Fans spin and the lights change.<br>
+<a href="https://bobby001za.github.io/#pc"><b>Open it up</b></a>
 </td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#controller"><img src="assets/controller.gif" alt="Interactive 3D game controller floating in front of a monitor. Its buttons press, sticks move and rings turn, then it comes apart into its inside parts. Click to try it." width="100%"></a><br>
+<b>Game controller</b><br>
+Press every button, move the sticks, turn the tension rings, then take it apart. Plug in a real controller and this one copies it.<br>
+<a href="https://bobby001za.github.io/#controller"><b>Pick it up</b></a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bobby001za.github.io/#gpu"><img src="assets/graphics-card.gif" alt="Interactive 3D graphics card with three glowing fans, coming apart into its cooler, circuit board and shell. Click to try it." width="100%"></a><br>
 <b>Graphics card</b><br>
 Slide a bar to take it apart, then tap the pieces. The insides are laid out from RTX 5090 teardown photos, in an original shell.<br>
 <a href="https://bobby001za.github.io/#gpu"><b>Take it apart</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://bobby001za.github.io/#laptop"><img src="assets/laptop.gif" alt="Interactive 3D gaming laptop with cyan and purple lighting, turning on an office desk. Click to try it." width="100%"></a><br>
+<b>Gaming laptop</b><br>
+Spin it, open the lid and press all 100 keys. What you type shows up on its screen.<br>
+<a href="https://bobby001za.github.io/#laptop"><b>Take it for a spin</b></a>
 </td>
 </tr>
 </table>
