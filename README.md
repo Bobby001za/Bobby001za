@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <a href="https://bobby001za.github.io/Feverfall/"><img src="assets/feverfall.png" alt="Feverfall: a free 3D card and board game for 2 to 4 players. Click to play in your browser." width="100%"></a>
+</p>
+
+<p align="center">
   <a href="https://bobby001za.github.io"><img src="assets/intro.gif" alt="Bobby Yang profile intro 2026, preview. Click to watch the full intro with sound." width="100%"></a><br>
   <sub><b>Profile intro 2026</b> · <a href="https://bobby001za.github.io">Watch the full 60-second intro with sound</a></sub>
 </p>
