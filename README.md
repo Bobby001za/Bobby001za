@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://bobby001za.github.io/EZPZresume/"><img src="assets/ezpzresume.png" alt="EZPZresume: make a job-ready CV for free. Click to open the site and make your CV." width="100%"></a>
+  <a href="https://bobby001za.github.io/DreamPC/"><img src="assets/dreampc.png" alt="dreamPC: see your PC in 3D before you buy it. Click to open the site and build your PC." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://bobby001za.github.io/DreamPC/"><img src="assets/dreampc.png" alt="dreamPC: see your PC in 3D before you buy it. Click to open the site and build your PC." width="100%"></a>
+  <a href="https://bobby001za.github.io/EZPZresume/"><img src="assets/ezpzresume.png" alt="EZPZresume: make a job-ready CV for free. Click to open the site and make your CV." width="100%"></a>
 </p>
 
 <p align="center">
