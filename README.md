@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://bobby001za.github.io/Feverfall/"><img src="assets/feverfall.png" alt="Feverfall: a free 3D card and board game for 2 to 4 players. Click to play in your browser." width="100%"></a>
+  <a href="https://bobby001za.github.io/Feverfall/"><img src="assets/dreampc.png" alt="dreamPC: see your PC in 3D before you buy it. Click to open the site and build your PC." width="100%"></a>
 </p>
 
 <p align="center">
