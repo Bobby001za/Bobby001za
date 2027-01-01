@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Bobby001za/FileBridge"><img src="assets/spacebridgelink.png" alt="Space Bridge Link: move files between your PC and phone. Click to get the app." width="100%"></a>
+</p>
+
+<p align="center">
   <a href="https://bobby001za.github.io"><img src="assets/intro.gif" alt="Bobby Yang profile intro 2026, preview. Click to watch the full intro with sound." width="100%"></a><br>
   <sub><b>Profile intro 2026</b> · <a href="https://bobby001za.github.io">Watch the full 60-second intro with sound</a></sub>
 </p>
@@ -24,6 +28,29 @@ Today I put that knowledge to work with AI. It handles the repetitive build work
 Every day I push the workflow a little further, using AI to produce more designs, test more ideas and spend my time on the decisions that matter. That's how I believe it was meant to be used: as a tool in a designer's hands.
 
 **Portfolio:** [bobby001za.github.io](https://bobby001za.github.io) · **Email:** [yangbobby47@gmail.com](mailto:yangbobby47@gmail.com) · **LinkedIn:** [bobbydyang](https://www.linkedin.com/in/bobbydyang) · **TikTok:** [@daydreamz_za](https://www.tiktok.com/@daydreamz_za) (17K followers)
+
+---
+
+### Space Bridge Link
+
+A free app for **Windows and Android**. It moves photos, videos, music, documents and whole folders between your PC and phone over your own Wi-Fi, with no cable, account or cloud. It also shows what is filling up your storage as a clear bar graph. The glass panels float over a planet seen from orbit: dark mode is the night side, light mode is the day side.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Bobby001za/FileBridge"><img src="assets/spacebridgelink-pc.jpg" alt="Space Bridge Link on Windows, sending videos to a phone while a bridge fills up. Click to see more." width="100%"></a><br>
+<b>On your PC</b><br>
+Laid out like File Explorer. Pick files, press Send and watch them cross the bridge.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Bobby001za/FileBridge"><img src="assets/spacebridgelink-phone.jpg" alt="Space Bridge Link on Android: choosing photos, the storage bar graph, and light mode. Click to see more." width="100%"></a><br>
+<b>On your phone</b><br>
+Send files back, see what is using your space, and switch between dark and light.
+</td>
+</tr>
+</table>
+
+**Download:** [Windows](https://github.com/Bobby001za/FileBridge/raw/main/downloads/SpaceBridgeLink.exe) · [Android](https://github.com/Bobby001za/FileBridge/raw/main/downloads/SpaceBridgeLink.apk) · [What it is and how to install it](https://github.com/Bobby001za/FileBridge#readme)
 
 ---
 
